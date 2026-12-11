@@ -1482,6 +1482,11 @@ img {
     position: relative;
 }
 
+.trainer-message .trainer-comment {
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+}
+
 .trainer-message::before {
     content: '';
     position: absolute;
@@ -1498,6 +1503,20 @@ img {
     margin: 0 auto;
     padding-bottom: 3rem;
     position: relative;
+}
+
+.trainer-swiper:not(.swiper-initialized) .swiper-wrapper {
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+}
+
+.trainer-swiper:not(.swiper-initialized) .swiper-slide {
+    scroll-snap-align: start;
+}
+
+.trainer-swiper:not(.swiper-initialized) .swiper-button-prev,
+.trainer-swiper:not(.swiper-initialized) .swiper-button-next {
+    display: none;
 }
 
 .trainer-swiper .swiper-slide {
